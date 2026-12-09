@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "repositoryName": "journeys-test-catalog",
+  "generatedAt": "2026-12-09T15:10:47Z",
+  "packages": [
+    {
+      "name": "hello_ui",
+      "versions": [
+        {
+          "releasedAt": "2026-12-09T15:04:37Z",
+          "publisherRef": "hello_ui-v1.0.0",
+          "url": "https://github.com/xAlisher/journeys-test-catalog/releases/download/v1.0.0/hello_ui-1.0.0.lgx",
+          "size": 2609,
+          "sha256": "9def9f633fc7563e432c03ce54d80ab1c9348333a5100a2eeedaeb19249ba1ff",
+          "rootHash": "f09f25c2068f3cb1342162c29747dc0989532531480fcda194bf49db0c0b97e2",
+          "manifest": {
+            "author": "",
+            "category": "example",
+            "dependencies": [],
+            "description": "First app from the docs (journeys wave 1)",
+            "display_name": "Hello Lane B",
+            "hashes": {
+              "assets": "d2f5ca7ebb8ebe009342506a13136662e56f349879b2c84694ebff3e69bc9a54",
+              "root": "f09f25c2068f3cb1342162c29747dc0989532531480fcda194bf49db0c0b97e2",
+              "variants": "3580b163f4714e93dafbe4b83b6003ff4ff8e727065795cd943140bdc4fe3a64",
+              "variants/linux-amd64": "e523734e75c02770bd3233436df66697d26ee3e71fa51f8c691db92a1cb13f66"
+            },
+            "icon": "assets/icon.png",
+            "main": {},
+            "manifestVersion": "0.6.0",
+            "name": "hello_ui",
+            "type": "ui_qml",
+            "version": "1.0.0",
+            "view": "Main.qml"
+          },
+          "signature": {
+            "algorithm": "ed25519",
+            "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjBLWkF6NUloOEFnbE1uaTlKX0tQbVBMZXY1VFM5UWwtZzZQQzRwc2JFSjgifQ",
+            "linkedDids": [],
+            "signature": "uW0dNOKGfmcVwydclo+vuOMpBvgcnxW4pD9r+IvFP+OVYDoBz+aWmtlEHwHwUblWgny9JLNpJaKmx+5M+aaRAg==",
+            "signer": {
+              "name": "Journeys wave 1 (throwaway)"
+            },
+            "version": 1
+          },
+          "icon": {
+            "path": "icons/c132ab14a3ed44b8e03e3c40a3b399506864885e92c97004b642e7ac642bb0f2.png",
+            "sha256": "c132ab14a3ed44b8e03e3c40a3b399506864885e92c97004b642e7ac642bb0f2",
+            "size": 1459
+          },
+          "urls": [
+            "https://github.com/xAlisher/journeys-test-catalog/releases/download/v1.0.0/hello_ui-1.0.0.lgx"
+          ]
+        }
+      ]
+    }
+  ]
+}
