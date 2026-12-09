@@ -1,11 +1,58 @@
 {
   "schemaVersion": 2,
   "repositoryName": "journeys-test-catalog",
-  "generatedAt": "2026-12-09T15:10:47Z",
+  "generatedAt": "2026-12-09T18:07:09Z",
   "packages": [
     {
       "name": "hello_ui",
       "versions": [
+        {
+          "releasedAt": "2026-12-09T18:06:56Z",
+          "publisherRef": "hello_ui-v1.1.0",
+          "url": "https://github.com/xAlisher/journeys-test-catalog/releases/download/v1.1.0/hello_ui-1.1.0.lgx",
+          "size": 2808,
+          "sha256": "47c491e158f1a5980cc35e25c26b332378d1087ce744a88be25b5fb211877696",
+          "rootHash": "8672be4472b086481bb402c07b98183d3894953a59afec8b17ea9a5a9893dd0d",
+          "manifest": {
+            "author": "",
+            "category": "example",
+            "dependencies": [],
+            "description": "First app from the docs (journeys wave 1)",
+            "display_name": "Hello Lane B",
+            "hashes": {
+              "assets": "d2f5ca7ebb8ebe009342506a13136662e56f349879b2c84694ebff3e69bc9a54",
+              "root": "8672be4472b086481bb402c07b98183d3894953a59afec8b17ea9a5a9893dd0d",
+              "variants": "cd437af28b9aaa18d17d343f343192ab1616076bc489f61937f32d4b17b4d079",
+              "variants/darwin-arm64": "fef27d1d6f6847b75e3fa507b23eb095f1fcf4980a1436d4207200fa836498c8",
+              "variants/linux-amd64": "fef27d1d6f6847b75e3fa507b23eb095f1fcf4980a1436d4207200fa836498c8"
+            },
+            "icon": "assets/icon.png",
+            "main": {},
+            "manifestVersion": "0.6.0",
+            "name": "hello_ui",
+            "type": "ui_qml",
+            "version": "1.1.0",
+            "view": "Main.qml"
+          },
+          "signature": {
+            "algorithm": "ed25519",
+            "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjBLWkF6NUloOEFnbE1uaTlKX0tQbVBMZXY1VFM5UWwtZzZQQzRwc2JFSjgifQ",
+            "linkedDids": [],
+            "signature": "1hK6R+KM5FymAn0GPu9d0MfPNafWus2/OsjtS6uT08qxyjU3vcH5ZmrCVXWTe3rO32eAb6dyV2ACjN//50F+AQ==",
+            "signer": {
+              "name": "Journeys wave 1 (throwaway)"
+            },
+            "version": 1
+          },
+          "icon": {
+            "path": "icons/c132ab14a3ed44b8e03e3c40a3b399506864885e92c97004b642e7ac642bb0f2.png",
+            "sha256": "c132ab14a3ed44b8e03e3c40a3b399506864885e92c97004b642e7ac642bb0f2",
+            "size": 1459
+          },
+          "urls": [
+            "https://github.com/xAlisher/journeys-test-catalog/releases/download/v1.1.0/hello_ui-1.1.0.lgx"
+          ]
+        },
         {
           "releasedAt": "2026-12-09T15:04:37Z",
           "publisherRef": "hello_ui-v1.0.0",
