@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "journeys-test-catalog",
+  "displayName": "Journeys test catalog (throwaway)",
+  "description": "One test app for the journeys wave 1 publish test. Not for use.",
+  "homepage": "https://github.com/xAlisher/journeys-test-catalog",
+  "indexUrl": "https://github.com/xAlisher/journeys-test-catalog/releases/download/index/index.json",
+  "trustedSigners": [
+    {"did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjBLWkF6NUloOEFnbE1uaTlKX0tQbVBMZXY1VFM5UWwtZzZQQzRwc2JFSjgifQ", "name": "Journeys wave 1 (throwaway)"}
+  ]
+}
